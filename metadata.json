@@ -1,0 +1,6 @@
+{
+  "name": "Realme Camera",
+  "description": "Realme 12 Pro Master Camera inspired experience with luxury watch aesthetics, multi-zoom periscope modes, street photography filters, and signature watermark.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
